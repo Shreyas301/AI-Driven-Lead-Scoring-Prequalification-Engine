@@ -1,0 +1,387 @@
+/* ─── FONTS ─────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+/* ─── BASE ────────────────────────────────────────── */
+html, body, .stApp {
+    background: #0d0d17 !important;
+    color: #e0e0f0 !important;
+    font-family: 'DM Sans', sans-serif !important;
+}
+
+.stApp > header { display: none; }
+
+/* ─── SIDEBAR ─────────────────────────────────────── */
+section[data-testid="stSidebar"] {
+    background: #111122 !important;
+    border-right: 1px solid #1e1e35 !important;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #c8c8e8 !important;
+    font-family: 'DM Sans', sans-serif !important;
+}
+
+.sidebar-logo {
+    font-family: 'Space Mono', monospace !important;
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff !important;
+    letter-spacing: -0.5px;
+}
+
+.sidebar-subtitle {
+    font-size: 11px;
+    color: #5555aa !important;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 2px;
+    margin-bottom: 16px;
+}
+
+/* ─── FORM STYLING ────────────────────────────────── */
+section[data-testid="stSidebar"] .stTextInput input,
+section[data-testid="stSidebar"] .stTextArea textarea,
+section[data-testid="stSidebar"] .stSelectbox > div > div {
+    background: #1a1a2e !important;
+    border: 1px solid #2a2a4a !important;
+    color: #e0e0f0 !important;
+    border-radius: 6px !important;
+}
+
+section[data-testid="stSidebar"] .stFormSubmitButton button {
+    background: linear-gradient(135deg, #ff4b4b 0%, #ff6b6b 100%) !important;
+    color: white !important;
+    font-weight: 700 !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-family: 'Space Mono', monospace !important;
+    font-size: 12px !important;
+    letter-spacing: 0.5px;
+}
+
+/* ─── STAT CARD ───────────────────────────────────── */
+.stat-card {
+    background: #1a1a2e;
+    border: 1px solid #2a2a4a;
+    border-radius: 10px;
+    padding: 14px 16px;
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    font-size: 13px;
+    color: #8888aa;
+    border-bottom: 1px solid #1e1e35;
+}
+
+.stat-row:last-child { border-bottom: none; }
+.stat-val { font-weight: 700; color: #e0e0f0 !important; font-family: 'Space Mono', monospace; }
+.stat-val.hot { color: #ff4b4b !important; }
+.stat-val.warm { color: #ff9f43 !important; }
+
+/* ─── MAIN TITLES ─────────────────────────────────── */
+.main-title {
+    font-family: 'Space Mono', monospace !important;
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    margin-bottom: 4px !important;
+    letter-spacing: -1px;
+}
+
+.main-subtitle {
+    font-size: 13px;
+    color: #5555aa;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 24px !important;
+}
+
+/* ─── METRIC CARDS ────────────────────────────────── */
+.metric-card {
+    background: linear-gradient(145deg, #1a1a2e, #141424);
+    border: 1px solid #2a2a4a;
+    border-radius: 12px;
+    padding: 20px 16px;
+    text-align: center;
+    transition: border-color 0.2s;
+}
+
+.metric-card:hover { border-color: #4444aa; }
+.metric-icon { font-size: 20px; margin-bottom: 8px; }
+.metric-val {
+    font-family: 'Space Mono', monospace;
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1;
+}
+.metric-label { font-size: 11px; color: #6666aa; text-transform: uppercase; letter-spacing: 1.5px; margin-top: 6px; }
+
+/* ─── PANEL TITLE ─────────────────────────────────── */
+.panel-title {
+    font-family: 'Space Mono', monospace;
+    font-size: 14px;
+    font-weight: 700;
+    color: #aaaacc;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.count-badge {
+    background: #2a2a4a;
+    color: #aaaadd;
+    border-radius: 20px;
+    padding: 2px 10px;
+    font-size: 11px;
+    font-family: 'Space Mono', monospace;
+    vertical-align: middle;
+}
+
+/* ─── LEAD CARDS ──────────────────────────────────── */
+.lead-card {
+    background: #111122;
+    border: 1px solid #1e1e35;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 4px;
+    transition: all 0.15s;
+}
+
+.lead-card:hover { border-color: #3a3a6a; background: #141428; }
+.lead-card.selected { border-color: #5555cc; background: #141430; }
+
+.lead-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
+.lead-name { font-weight: 600; font-size: 15px; color: #e8e8ff; }
+.lead-company { font-size: 12px; color: #6666aa; margin-top: 2px; }
+.lead-right { text-align: right; }
+.score-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.lead-card-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 11px;
+    color: #555577;
+    flex-wrap: wrap;
+}
+
+/* ─── BADGES ──────────────────────────────────────── */
+.badge-hot, .badge-warm, .badge-cool, .badge-cold {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 20px;
+    padding: 2px 8px;
+    letter-spacing: 0.5px;
+    font-family: 'Space Mono', monospace;
+    margin-top: 4px;
+}
+.badge-hot { background: rgba(255,75,75,0.15); color: #ff4b4b; border: 1px solid rgba(255,75,75,0.3); }
+.badge-warm { background: rgba(255,159,67,0.15); color: #ff9f43; border: 1px solid rgba(255,159,67,0.3); }
+.badge-cool { background: rgba(84,160,255,0.15); color: #54a0ff; border: 1px solid rgba(84,160,255,0.3); }
+.badge-cold { background: rgba(160,160,176,0.15); color: #a0a0b0; border: 1px solid rgba(160,160,176,0.3); }
+
+/* ─── DETAIL PANEL ────────────────────────────────── */
+.detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background: linear-gradient(145deg, #141428, #0f0f22);
+    border: 1px solid #2a2a4a;
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.detail-name { font-size: 22px; font-weight: 700; color: #ffffff; letter-spacing: -0.5px; }
+.detail-company { font-size: 14px; color: #6666aa; margin-top: 4px; }
+.detail-email { font-size: 12px; color: #4444aa; margin-top: 8px; }
+
+/* ─── SCORE RING ──────────────────────────────────── */
+.score-ring-container {
+    position: relative;
+    width: 110px;
+    height: 110px;
+}
+
+.score-ring-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Space Mono', monospace;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* ─── BREAKDOWN BARS ──────────────────────────────── */
+.breakdown-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.breakdown-label { font-size: 13px; color: #8888aa; min-width: 160px; }
+
+.breakdown-bar-bg {
+    flex: 1;
+    background: #1a1a2e;
+    border-radius: 4px;
+    height: 6px;
+    overflow: hidden;
+}
+
+.breakdown-bar {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+.breakdown-score {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: #aaaacc;
+    min-width: 28px;
+    text-align: right;
+}
+
+/* ─── AI SUMMARY ──────────────────────────────────── */
+.ai-summary {
+    background: linear-gradient(135deg, #0f1535, #121224);
+    border: 1px solid #2233aa;
+    border-left: 3px solid #4455ff;
+    border-radius: 10px;
+    padding: 16px 20px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #c0c0e0;
+    margin-bottom: 8px;
+}
+
+/* ─── DETAIL FIELDS ───────────────────────────────── */
+.detail-field {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #1a1a2e;
+    font-size: 13px;
+}
+
+.field-key { color: #5555aa; }
+.field-val { color: #c0c0e0; font-weight: 500; }
+
+/* ─── PAIN BOX ────────────────────────────────────── */
+.pain-box {
+    background: #111122;
+    border: 1px solid #2a2a4a;
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-size: 13px;
+    color: #9090b0;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+/* ─── ACTION ITEMS ────────────────────────────────── */
+.action-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    background: #111122;
+    border: 1px solid #1e1e35;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: #c0c0e0;
+}
+
+.action-num {
+    background: #2a2a5a;
+    color: #8888ff;
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+    font-family: 'Space Mono', monospace;
+}
+
+/* ─── EMPTY STATE ─────────────────────────────────── */
+.empty-state {
+    text-align: center;
+    padding: 80px 40px;
+    color: #3a3a5a;
+}
+
+.empty-icon { font-size: 48px; margin-bottom: 16px; }
+.empty-title { font-family: 'Space Mono', monospace; font-size: 18px; color: #4a4a6a; margin-bottom: 8px; }
+.empty-sub { font-size: 13px; color: #3a3a5a; line-height: 1.6; max-width: 300px; margin: 0 auto; }
+
+/* ─── STREAMLIT OVERRIDES ─────────────────────────── */
+h1, h2, h3, h4 { color: #e0e0f0 !important; font-family: 'DM Sans', sans-serif !important; }
+h4 { font-size: 13px !important; text-transform: uppercase; letter-spacing: 1.5px; color: #6666aa !important; margin: 16px 0 10px !important; }
+
+.stButton button {
+    background: #1a1a2e !important;
+    color: #c0c0e0 !important;
+    border: 1px solid #2a2a4a !important;
+    border-radius: 6px !important;
+    font-size: 12px !important;
+    font-family: 'DM Sans', sans-serif !important;
+    transition: all 0.15s !important;
+}
+
+.stButton button:hover {
+    background: #2a2a4a !important;
+    border-color: #4a4a7a !important;
+    color: #ffffff !important;
+}
+
+/* View Details buttons in lead list */
+div[data-testid="column"] .stButton button {
+    background: transparent !important;
+    border: none !important;
+    border-top: 1px solid #1e1e35 !important;
+    border-radius: 0 !important;
+    color: #4444aa !important;
+    font-size: 11px !important;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px !important;
+    margin-top: -4px;
+}
+
+div[data-testid="column"] .stButton button:hover {
+    color: #8888ff !important;
+    background: transparent !important;
+    border-color: #1e1e35 !important;
+}
+
+.stSpinner > div { border-top-color: #5555ff !important; }
+div[data-testid="stMarkdownContainer"] p { color: #9090b0; }
+
+/* hide streamlit branding */
+#MainMenu, footer, .viewerBadge_container__1QSob { display: none !important; }
